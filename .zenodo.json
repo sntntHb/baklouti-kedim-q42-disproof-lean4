@@ -1,0 +1,16 @@
+{
+  "title": "Disproof of Question 4.2 of Baklouti & Kedim (2013) in Pure Lean 4",
+  "description": "This repository contains a complete, standalone, pure Lean 4 (Init-only) formalization disproving Question 4.2 of Ali Baklouti and Imed Kedim, \"Open problems in deformation theory of discontinuous groups acting on homogeneous spaces\" (Int. J. Open Problems Comput. Math., Vol. 6, No. 1, March 2013, pp. 115–131, p. 126; catalog ID FORM-20754).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
